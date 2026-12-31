@@ -254,7 +254,6 @@ body {
 
 .story-card img {
   width: 100%;
-  aspect-ratio: 2/3;
   object-fit: cover;
   display: block;
 }
@@ -413,8 +412,68 @@ body {
     gap: 35px;
   }
 
-  .story-container,
+  .story-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .features-container {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .header {
+    padding: 18px 5%;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .hero {
+    min-height: 75vh;
+    padding: 70px 6%;
+    background-position: center;
+  }
+
+  .hero h1 {
+    font-size: 35px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .character-section,
+  .story-section,
+  .features-section,
+  .contact-section {
+    padding: 70px 6%;
+  }
+
+  .character-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .character-image img {
+    height: 380px;
+  }
+
+  .character-info {
+    text-align: center;
+  }
+
+  .character-info h3 {
+    font-size: 40px;
+  }
+
+  .story-container,
+  .features-container {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading {
+    margin-top: 40px;
   }
 }
