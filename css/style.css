@@ -91,10 +91,21 @@ body {
 }
 
 .hero-subtitle {
+  display: flex;
   font-size: 12px;
+  gap: 12px;
+  align-items: center;
   letter-spacing: 5px;
   color: var(--color-secondary);
   margin-bottom: 25px;
+}
+
+.hero-subtitle span {
+  display: inline-block;
+  width: 25px;
+  height: 2px;
+  font-weight: 700px;
+  background: var(--color-accent);
 }
 
 .hero h1 {
