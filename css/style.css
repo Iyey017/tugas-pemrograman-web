@@ -487,4 +487,30 @@ body {
   .section-heading {
     margin-top: 40px;
   }
+
+  /* style navbar dilayar hp */
+  .menu-toggle {
+    display: block;
+    background: none;
+    border: none;
+    color: var(--color-primary);
+    font-size: 25px;
+    cursor: pointer;
+  }
+
+  .nav-menu {
+    display: none;
+    position: absolute;
+    top: 65px;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    gap: 25px;
+    padding: 30px;
+    background-color: var(--bg-main);
+  }
+
+  .nav-menu.active {
+    display: flex;
+  }
 }

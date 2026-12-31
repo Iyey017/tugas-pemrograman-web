@@ -1,4 +1,23 @@
 // Navbar
+const menuToggle = document.querySelector(".menu-toggle");
+const navMenu = document.querySelector(".nav-menu");
+
+// Membuka saat logo humbarger di klik
+menuToggle.addEventListener("click", function () {
+  navMenu.classList.toggle("active");
+  const isOpen = navMenu.classList.contains("active");
+  menuToggle.setAttribute("aria-expanded", isOpen);
+});
+
+// Tertutup saat logo humbarger di klik
+const navLinks = document.querySelectorAll(".nav menu a");
+
+navLinks.forEach(function (link) {
+  link.addEventListener("click", function () {
+    navMenu.classList.remove("active");
+    menuToggle.setAttribute("aria-expanded", "false");
+  });
+});
 
 // Character
 
