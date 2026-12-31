@@ -8,10 +8,10 @@
     <script src="/js/script.js" defer></script>
   </head>
   <body>
-    <header>
+    <header class="header">
       <!-- Nav Website | Bagian menunjukan navigasi atau petunjuk bagian dalam website-->
       <nav class="navbar">
-        <a href="#hero" class="Logo">STroM.</a>
+        <a href="#hero" class="logo">STroM<span>.</span></a>
         <ul class="nav-menu">
           <li>
             <a href="#hero">Home</a>
@@ -61,41 +61,118 @@
 
         <div class="character-container">
           <div class="character-image">
-            <img src="/assets/character/regulus.png" alt="Karakter" />
+            <img src="/assets/character/regulus.png" alt="Regulus" />
           </div>
           <div class="character-info">
-            <h3>Character Name</h3>
-            <p>Info mengenai karakter ini</p>
+            <p class="character-label">Pirate</p>
+            <h3>Regulus</h3>
+            <p>
+              Di perairan lepas London, kapal-kapal bajak laut yang dimodifikasi
+              dari perahu nelayan mengarungi lautan. Mereka adalah para bajak
+              laut—bajak laut yang menyimpang dari aturan. Mereka adalah penyiar
+              radio (DJ)—penyiar yang menyiarkan musik rock melalui gelombang
+              radio. Mereka adalah ...
+            </p>
+            <a href="#story">Main Story</a>
           </div>
         </div>
       </section>
 
       <section id="story" class="story-section">
         <!-- Kumpulan Story tiap Chapter -->
-        <div class="section-heading"></div>
+        <div class="section-heading">
+          <p>MAIN STORY</p>
+          <h2>Discover About The Storm</h2>
+        </div>
         <div class="story-container">
           <article class="story-card">
             <img src="/assets/poster/0.png" alt="Prolog" />
-            <h3>Prolog</h3>
-            <p>Mengenai Prolog tersebut</p>
-            <a href="#">Read More</a>
+            <div class="story-info">
+              <h3>Prolog</h3>
+              <p>Mengenai Prolog tersebut</p>
+              <a href="#">Read More</a>
+            </div>
+          </article>
+
+          <article class="story-card">
+            <img src="/assets/poster/1.png" alt="Prolog" />
+            <div class="story-info">
+              <h3>Chapter 1</h3>
+              <p>Mengenai Prolog tersebut</p>
+              <a href="#">Read More</a>
+            </div>
+          </article>
+
+          <article class="story-card">
+            <img src="/assets/poster/2.png" alt="Prolog" />
+            <div class="story-info">
+              <h3>Chapter 2</h3>
+              <p>Mengenai Prolog tersebut</p>
+              <a href="#">Read More</a>
+            </div>
           </article>
         </div>
       </section>
 
       <section id="features" class="features-section">
         <!-- Keungulan Website -->
-        <h2>Explore The World</h2>
-        <p>Isi mengenai hal itu nanti</p>
+        <div class="section-heading">
+          <p>ABOUT STroM.</p>
+          <h2>Apa aja yang ada di STorM.</h2>
+        </div>
+
+        <div class="features-container">
+          <article class="feature-card">
+            <h3>Characters</h3>
+            <p>Menceritakan Backstory dari Masing masing karakter</p>
+          </article>
+          <article class="feature-card">
+            <h3>Story</h3>
+            <p>Main story yang terdapat pada game dalam bahasa indonesia</p>
+          </article>
+          <article class="feature-card">
+            <h3>Archives</h3>
+            <p>Kumpulan story selain main story, seperti story events</p>
+          </article>
+        </div>
       </section>
 
       <section id="contact" class="contact-section">
         <!-- Formulir untuk menghubungi developer -->
-        <h2>Stay Connected</h2>
+        <div class="section-heading">
+          <p>CONTACT</p>
+          <h2>Kritik & Saran</h2>
+        </div>
         <form id="contact-form">
-          <input type="text" id="name" placeholder="Your Name" required />
-          <input type="email" id="email" placeholder="Your Email" required />
-          <textarea id="message" placeholder="Your Message" required></textarea>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input
+              type="text"
+              id="name"
+              placeholder="Enter your name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea
+              id="message"
+              placeholder="Write your message"
+              required
+            ></textarea>
+          </div>
+
           <button type="submit">Send Message</button>
         </form>
       </section>
@@ -103,7 +180,11 @@
 
     <footer class="footer">
       <!-- Informasi Penutup -->
-      <p>&copy; 2026. Fanbased Website</p>
+      <div class="footer-content">
+        <h2 class="logo">STorM<span>.</span></h2>
+        <p>Kumpulan cerita dari Reverse: 1999.</p>
+        <p class="copyright">&copy; 2026. Fanbased Website</p>
+      </div>
     </footer>
   </body>
 </html>
