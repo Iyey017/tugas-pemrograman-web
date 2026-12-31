@@ -80,7 +80,7 @@ body {
   padding: 80px 7%;
   background-image:
     linear-gradient(90deg, rgba(26, 25, 24, 0.78), rgba(26, 25, 24, 0.35)),
-    url("/assets/background/v11_5.jpg");
+    url("assets/background/v11_5.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -180,7 +180,7 @@ body {
 .character-image {
   background-image:
     linear-gradient(45deg, rgba(26, 25, 24, 0.85), rgba(26, 25, 24, 0.45)),
-    url("/assets/background/VqJ3zb3ibX9wHcMDWW7Kal6vXRQCnpF5Cm-4YRM08G4E0GZ1iQxlCl-S8GkKeaSLSRlE-oBrzENMqjlFM9WnVkrAF6piajSiBSn0BCquwNswzz_1Ci8s2o2_Fr6C5_J1Xt6z6BK0g4V6Zi77ap_mU7reXdW_.jpg");
+    url("assets/background/VqJ3zb3ibX9wHcMDWW7Kal6vXRQCnpF5Cm-4YRM08G4E0GZ1iQxlCl-S8GkKeaSLSRlE-oBrzENMqjlFM9WnVkrAF6piajSiBSn0BCquwNswzz_1Ci8s2o2_Fr6C5_J1Xt6z6BK0g4V6Zi77ap_mU7reXdW_.jpg");
   flex: 1;
   display: flex;
   justify-content: center;
