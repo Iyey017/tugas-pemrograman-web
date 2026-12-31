@@ -1,0 +1,21 @@
+:root {
+  --bg-main: #1a1918;
+  --bg-secondary: #2b2825;
+  --color-primary: #e8dec8;
+  --color-secondary: #d4c4a8;
+  --color-accent: #9c5147;
+  --font-heading: "Georgia", serif;
+  --font-body: "Arial", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--color-primary);
+  font-family: var(--font-body);
+}
